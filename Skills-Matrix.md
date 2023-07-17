@@ -1,5 +1,9 @@
 Welcome to Jyotirmoy Roy's Skills-Matrix wiki!
 
+Agile program delivery:
+1. Rally.
+2. Progressive Elaboration.
+
 Operating Systems: 
 1. RedHat Linux 6x - Operations (general, application installation, WebSphere and Oracle administration)
 2. Guardian OS (D30/45, G06x, OSH) - Operations, administration and HP NonStop application development.
