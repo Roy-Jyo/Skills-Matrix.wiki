@@ -1,3 +1,5 @@
+Managing program of work to deliver the NEW Unsecured Lending Platform for newly acquired Citibank's USL business including White Label partners. Responsible for circa ~$20 million program over the period of 18 months for Product Configuration Function and Payments management. Responsible for 2 agile squads to towards the TSA deadline.
+
 Responsible for the delivery function of transformational and Risk programs for Westpac Institutional Bank's Reconciliation, Payments, Billing and Pricing functions.
 
 Managing production support of 45 applications for GTS (Global Transaction Services) domain in Westpac Institutional Bank division. Business and Customer critical applications include domestic payments, digital channels, reconciliation, billing, and pricing.
