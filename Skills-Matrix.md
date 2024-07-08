@@ -16,11 +16,12 @@ Programming Language:
 
 Utilities:
 1. Batch scheduling - ControlM, Windows Batch Scheduler.
-2. Release management - JIRA, CI/CD, Cara, Jenkins, Rally, Visual Source Safe, PVCS.
+2. Release management/ Test tools - JIRA, CI/CD, Cara, Jenkins, Rally, Visual Source Safe, PVCS, POSTMAN.
 3. ITSM/ Standards - SNOW (Most modules), Remedy, ITIL v4 foundation, ITIL v3 Practitioner, TOGAF, CPG-229 (including related standards), PCIDSS, ISO44000.
 4. Integration tools - DTSS, Business Objects, PowerBI, XML/API/JSON.
 5. RISK Systems - Sailpoint IIQ, CyberArk, IBM JUNO workflow, Orion Archer.
 6. Payments systems - AMH/SAA, GPP, NPP/OSKO, LVSS, RITS, EXIGO.
+
 
 
 
