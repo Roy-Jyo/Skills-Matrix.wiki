@@ -1,8 +1,15 @@
 Welcome to Jyotirmoy Roy's Skills-Matrix wiki!
 
+ITSM Tooling (Configuration)
+1. BMC Helix
+2. BMC Remedy ARS
+3. JIRA Service Management (JSM)
+4. Service Now
+
 Agile program delivery:
 1. Rally.
 2. Progressive Elaboration.
+3. JIRA, Confluence (Atlassian suite)
 
 Operating Systems: 
 1. RedHat Linux 6x - Operations (general, application installation, WebSphere and Oracle administration)
@@ -17,7 +24,7 @@ Programming Language:
 Utilities:
 1. Batch scheduling - ControlM, Windows Batch Scheduler.
 2. Release management/ Test tools - JIRA, CI/CD, Cara, Jenkins, Rally, Visual Source Safe, PVCS, POSTMAN.
-3. ITSM/ Standards - SNOW (Most modules), Remedy, ITIL v4 foundation, ITIL v3 Practitioner, TOGAF, CPG-229 (including related standards), PCIDSS, ISO44000.
+3. ITSM/ Standards - SNOW (Most modules), Remedy, BMC Helix, JIRA Service Management (JSM), ITIL v4 foundation, ITIL v3 Practitioner, TOGAF, CPG-229 (including related standards), PCIDSS, ISO44000.
 4. Integration tools - DTSS, Business Objects, PowerBI, XML/API/JSON.
 5. RISK Systems - Sailpoint IIQ, CyberArk, IBM JUNO workflow, Orion Archer.
 6. Payments systems - AMH/SAA, GPP, NPP/OSKO, LVSS, RITS, EXIGO.
