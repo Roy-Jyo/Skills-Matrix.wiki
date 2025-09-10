@@ -13,7 +13,7 @@ Principles:
 * Iterate architecture if required (on feedback)
 * Confirm Capacity
 * Identify Risks
-* Finalise Cost Estimates
+* Finalise Cost Estimates (Story Points/ T-Shirt sizing etc.)
 * Draft Dependency and Contingency
 
 - Design Solution
